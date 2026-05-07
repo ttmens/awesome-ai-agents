@@ -278,6 +278,29 @@ Multi-agent, Build-your-own
 - [Twitter](https://twitter.com/dysmemic)
 </details>
 
+## [AI Radar Wiki](https://github.com/ttmens/ai-radar-wiki)
+Self-evolving AI knowledge base that autonomously collects, classifies, and visualizes AI ecosystem data
+
+<details>
+
+![Image](https://ttmens.github.io/ai-radar-wiki/graph-preview.png)
+
+### Category
+Knowledge management, Autonomous data collection, Productivity
+
+### Description
+
+- **Autonomous data collection**: Gathers data from GitHub, arXiv, Hacker News, and Product Hunt every 4 hours without manual intervention.
+- **AI-powered classification**: Automatically classifies collected data into 4 pillars — capabilities, patterns, ecosystem, and business.
+- **Self-evolving knowledge graph**: Continuously updates and grows the knowledge base, creating an interactive visualization of the AI landscape.
+- **Built for Product Managers**: Provides actionable insights on AI trends, tools, and patterns to inform product decisions.
+- **Open-source and free**: MIT licensed, with a live interactive demo available.
+
+### Links
+- [GitHub](https://github.com/ttmens/ai-radar-wiki)
+- [Live Demo](https://ttmens.github.io/ai-radar-wiki/graph.html)
+</details>
+
 ## [Aider](https://github.com/paul-gauthier/aider)
 Use command line to edit code in your local repo
 
